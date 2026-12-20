@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hermes Drive Sync 是一款个人同步工具。它在私人服务器上运行，通过 rclone 每 30 分钟同步一次指定目录与 Google 云端硬盘中的文件。">
+  <meta name="referrer" content="no-referrer">
+  <title>Hermes Drive Sync · 个人云盘同步工具</title>
+  <link rel="canonical" href="https://weissgoat.github.io/hermes-drive-sync/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://weissgoat.github.io/hermes-drive-sync/">
+  <link rel="alternate" hreflang="en" href="https://weissgoat.github.io/hermes-drive-sync/en/">
+  <link rel="alternate" hreflang="x-default" href="https://weissgoat.github.io/hermes-drive-sync/">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="./"><img width="36" height="36" src="mark.svg" alt="">Hermes Drive Sync</a>
+    <nav aria-label="网站导航">
+      <a href="./" aria-current="page">应用介绍</a>
+      <a href="./privacy/">隐私权政策</a>
+    </nav>
+    <a class="language" href="en/" lang="en"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M3 12h18"/></svg>English</a>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">个人云盘同步工具</p>
+      <h1>文本双向同步，<br><span>图片单向备份。</span></h1>
+      <p class="lead">Hermes Drive Sync 是一款个人同步工具。它在私人服务器上运行，通过 rclone 每 30 分钟同步一次指定目录与 Google 云端硬盘中的文件。</p>
+      <div class="actions">
+        <a class="button" href="./privacy/">查看隐私权政策<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.5-6.5 6.5 6.5-6.5 6.5"/></svg></a>
+        <a class="link" href="#rules">同步规则<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+      </div>
+    </div>
+    <img class="transfer" width="520" height="338" src="transfer.svg" alt="服务器上的文件夹与云端硬盘之间的文件传输示意图">
+  </section>
+  <section class="rules" id="rules">
+    <h2>同步规则</h2>
+    <div class="columns">
+      <div>
+        <div class="sign"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h17l-4-4m5 14H4l4 4"/></svg></div>
+        <h3>文本双向更新</h3>
+        <p>两端的文本文件保持一致。在任意一端修改或删除文本，变更都会同步到另一端。</p>
+      </div>
+      <div>
+        <div class="sign"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="17" rx="3"/><circle cx="15.8" cy="9" r="1.4"/><path d="m2.5 17 5.6-5.6a1.3 1.3 0 0 1 1.8 0l9.1 9"/></svg></div>
+        <h3>图片单向上传</h3>
+        <p>将近期新增的图片从服务器复制到云端。云端已有的同名文件会保留，工具不会覆盖它们。</p>
+      </div>
+      <div>
+        <div class="sign"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.2c3 2.2 5.4 3 8 3.7V12c0 4.4-4.3 8.2-8 9.7-3.7-1.5-8-5.3-8-9.7V5.9c2.6-.7 5-1.5 8-3.7Z"/><path d="m8.8 12 2.2 2.2 4.5-4.5"/></svg></div>
+        <h3>校验后清理本地副本</h3>
+        <p>仅清理已标记且超过 7 天的图片。清理前会核对云端副本的大小和 MD5 校验值，保留云端原件。</p>
+      </div>
+    </div>
+  </section>
+  <section class="permit">
+    <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10" width="15" height="11" rx="2.5"/><path d="M7.5 10V7a4.5 4.5 0 1 1 9 0v3M12 14.5v2"/></svg>
+    <div>
+      <h2>为什么需要云端硬盘权限？</h2>
+      <p>为了同步由其他应用创建的现有文件，工具需要完整的 Google 云端硬盘读写权限。实际同步范围由账户持有人指定。只有持有人能配置此工具，本网站不提供登录或上传功能。</p>
+    </div>
+    <a class="link" href="https://myaccount.google.com/connections">管理 Google 授权<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 18 6M6.5 6H18v11.5"/></svg></a>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 WeissGoat</span>
+    <a href="./privacy/">隐私权政策</a>
+    <a href="https://github.com/WeissGoat/hermes-drive-sync/issues">联系维护者<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 18 6M6.5 6H18v11.5"/></svg></a>
+  </div>
+</footer>
+</body>
+</html>

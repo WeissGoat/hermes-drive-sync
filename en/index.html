@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hermes Drive Sync runs on a private server. Every 30 minutes, it uses rclone to sync text files and back up images in selected folders to Google Drive.">
+  <meta name="referrer" content="no-referrer">
+  <title>Hermes Drive Sync · Personal Google Drive sync</title>
+  <link rel="canonical" href="https://weissgoat.github.io/hermes-drive-sync/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://weissgoat.github.io/hermes-drive-sync/">
+  <link rel="alternate" hreflang="en" href="https://weissgoat.github.io/hermes-drive-sync/en/">
+  <link rel="alternate" hreflang="x-default" href="https://weissgoat.github.io/hermes-drive-sync/">
+  <link rel="icon" href="../mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="./"><img width="36" height="36" src="../mark.svg" alt="">Hermes Drive Sync</a>
+    <nav aria-label="Main navigation">
+      <a href="./" aria-current="page">Overview</a>
+      <a href="./privacy/">Privacy Policy</a>
+    </nav>
+    <a class="language" href="../" lang="zh-Hans"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M3 12h18"/></svg>简体中文</a>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Personal Google Drive sync</p>
+      <h1>Two-way text sync.<br><span>One-way backup.</span></h1>
+      <p class="lead">Hermes Drive Sync runs on a private server. Every 30 minutes, it uses rclone to sync text files and back up images in selected folders to Google Drive.</p>
+      <div class="actions">
+        <a class="button" href="./privacy/">Read the privacy policy<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.5-6.5 6.5 6.5-6.5 6.5"/></svg></a>
+        <a class="link" href="#rules">How it works<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+      </div>
+    </div>
+    <img class="transfer" width="520" height="338" src="../transfer.svg" alt="Files moving between a folder on a private server and cloud storage">
+  </section>
+  <section class="rules" id="rules">
+    <h2>How it works</h2>
+    <div class="columns">
+      <div>
+        <div class="sign"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h17l-4-4m5 14H4l4 4"/></svg></div>
+        <h3>Two-way text sync</h3>
+        <p>Edits and deletions to text files on either side carry over to the other. Both folders stay up to date.</p>
+      </div>
+      <div>
+        <div class="sign"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="17" rx="3"/><circle cx="15.8" cy="9" r="1.4"/><path d="m2.5 17 5.6-5.6a1.3 1.3 0 0 1 1.8 0l9.1 9"/></svg></div>
+        <h3>One-way image backup</h3>
+        <p>Recent images are copied from the server to Google Drive. The tool skips files that already exist at the destination.</p>
+      </div>
+      <div>
+        <div class="sign"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.2c3 2.2 5.4 3 8 3.7V12c0 4.4-4.3 8.2-8 9.7-3.7-1.5-8-5.3-8-9.7V5.9c2.6-.7 5-1.5 8-3.7Z"/><path d="m8.8 12 2.2 2.2 4.5-4.5"/></svg></div>
+        <h3>Verified local cleanup</h3>
+        <p>For flagged images over seven days old, the tool checks the size and MD5 checksum of the Drive copy before deleting the local copy. The Drive copy stays in place.</p>
+      </div>
+    </div>
+  </section>
+  <section class="permit">
+    <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10" width="15" height="11" rx="2.5"/><path d="M7.5 10V7a4.5 4.5 0 1 1 9 0v3M12 14.5v2"/></svg>
+    <div>
+      <h2>Why does the tool need Drive access?</h2>
+      <p>Full Google Drive access lets the tool sync existing files created by other apps. Only the account holder configures the tool and selects the folders it syncs. This site has no sign-in or upload form.</p>
+    </div>
+    <a class="link" href="https://myaccount.google.com/connections">Manage Google access<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 18 6M6.5 6H18v11.5"/></svg></a>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 WeissGoat</span>
+    <a href="./privacy/">Privacy Policy</a>
+    <a href="https://github.com/WeissGoat/hermes-drive-sync/issues">Contact<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 18 6M6.5 6H18v11.5"/></svg></a>
+  </div>
+</footer>
+</body>
+</html>
